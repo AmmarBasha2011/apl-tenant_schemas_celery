@@ -1,0 +1,20 @@
+{
+  "name": "tenant_schemas_celery",
+  "package": "tenant-schemas-celery",
+  "version": "1.0.0",
+  "title": "مكتبة tenant_schemas_celery — مكتبة tenant_schemas_celery للغة APL للغة APL",
+  "description": "مكتبة tenant_schemas_celery للغة APL. كلمات عربية للغة APL تلف حزمة tenant_schemas_celery.",
+  "entry": "tenant_schemas_celery_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tenant-schemas-celery"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tenant_schemas_celery"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tenant_schemas_celery"
+}
